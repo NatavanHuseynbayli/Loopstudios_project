@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Loopstudios creates immersive virtual reality experiences for brands around the world."
+    />
+    <title>Loopstudios | Immersive Experiences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__inner">
+        <nav class="navigation" aria-label="Main navigation">
+          <a class="wordmark" href="#" aria-label="Loopstudios home">loopstudios</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="primary-links"
+          >
+            <span></span>
+            <span></span>
+          </button>
+          <div class="navigation__links" id="primary-links">
+            <a href="#about">About</a>
+            <a href="#creations">Careers</a>
+            <a href="#creations">Events</a>
+            <a href="#creations">Products</a>
+            <a href="#footer">Support</a>
+          </div>
+        </nav>
+        <h1 class="hero__title">Immersive<br />experiences<br />that deliver</h1>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro content-width" id="about" aria-labelledby="intro-title">
+        <img
+          class="intro__image"
+          src="images/intro.jpg"
+          alt="Virtual reality headset with colorful light reflections"
+        />
+        <div class="intro__copy">
+          <h2 id="intro-title">The leader in interactive VR</h2>
+          <p>
+            Founded in 2011, Loopstudios has been producing world-class virtual reality
+            projects for some of the best companies around the globe. Our award-winning
+            creations have transformed businesses through digital experiences that bind
+            to their brand.
+          </p>
+        </div>
+      </section>
+
+      <section class="creations content-width" id="creations" aria-labelledby="creations-title">
+        <div class="creations__heading">
+          <h2 id="creations-title">Our creations</h2>
+          <a class="see-all see-all--desktop" href="#creation-grid">See all</a>
+        </div>
+        <div class="creation-grid" id="creation-grid">
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/deep-earth.jpg" alt="Blue planet earth viewed from space" />
+            <span>Deep<br />earth</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/night-arcade.jpg" alt="Arcade game controls and screens" />
+            <span>Night<br />arcade</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/soccer-team.jpg" alt="Soccer player on a field" />
+            <span>Soccer<br />team VR</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/the-grid.jpg" alt="Sports car on a road" />
+            <span>The<br />grid</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/from-above.jpg" alt="Landscape viewed from above" />
+            <span>From up<br />above VR</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/pocket-borealis.jpg" alt="Northern lights in the night sky" />
+            <span>Pocket<br />borealis</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/curiosity.jpg" alt="Robot exploring an environment" />
+            <span>The<br />curiosity</span>
+          </a>
+          <a class="creation-card" href="#creation-grid">
+            <img src="images/fisheye.jpg" alt="Mountain landscape beneath a clear sky" />
+            <span>Make it<br />fisheye</span>
+          </a>
+        </div>
+        <a class="see-all see-all--mobile" href="#creation-grid">See all</a>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="footer__inner content-width">
+        <div class="footer__brand">
+          <a class="wordmark" href="#" aria-label="Loopstudios home">loopstudios</a>
+          <nav class="footer__links" aria-label="Footer navigation">
+            <a href="#about">About</a>
+            <a href="#creations">Careers</a>
+            <a href="#creations">Events</a>
+            <a href="#creations">Products</a>
+            <a href="#footer">Support</a>
+          </nav>
+        </div>
+        <div class="footer__meta">
+          <div class="social-links" role="group" aria-label="Social media">
+            <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="https://x.com/" aria-label="X" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p>© 2021 Loopstudios. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector(".navigation");
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("navigation--open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+        document.body.classList.toggle("menu-open", isOpen);
+      });
+
+      document.querySelectorAll(".navigation__links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navigation.classList.remove("navigation--open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open menu");
+          document.body.classList.remove("menu-open");
+        });
+      });
+    </script>
+  </body>
+</html>
